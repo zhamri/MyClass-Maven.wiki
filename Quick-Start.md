@@ -1,20 +1,20 @@
 # Directory Structure
-## POM file
+### POM file
 1. yourMavenProject/pom.xml
 
-## Main Location
+### Main Location
 1. yourMavenProject/src/main/java
 1. yourMavenProject/src/main/resources
 
-## Test Location
+### Test Location
 1. yourMavenProject/src/test/java
 1. yourMavenProject/src/test/resources
 
-## Web Application Location
+### Web Application Location
 1. yourMavenProject/src/test/webapp
 
 ---
-## Create Directories
+### Create Directories
 Examples:
 ```
 $ mkdir -p src/main/java
@@ -22,22 +22,22 @@ $ mkdir -p src/test/java
 $ mkdir -p src/main/java/com/soc/sitw3054
 ```
 
-## Create New `pom.xml`
+### Create New `pom.xml`
 Examples: (go to `yourMavenProject` directory)
 ```
 $ touch pom.xml
 ```
-## Create New Java File
+### Create New Java File
 Examples:
 ```
 $ touch src/main/java/com/soc/sitw3054/HelloWorld.java
 ```
 
-## Test Maven Project
+### Test Maven Project
 ```
 $ mvn package
 ```
-## Run Java Program
+### Run Java Program
 Example: (go to the `target` directory)
 ```
 $ java -cp yourMavenProject-1.0.jar com.soc.stiw3054.HelloWorld
