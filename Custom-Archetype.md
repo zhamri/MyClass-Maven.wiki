@@ -22,8 +22,9 @@ mvn archetype:generate -DarchetypeArtifactId=ucp-based -DarchetypeGroupId=com.zh
 ### References:
 
 1. https://maven.apache.org/guides/introduction/introduction-to-archetypes.html
-2. https://maven.apache.org/guides/mini/guide-creating-archetypes.html
-3. http://maven.apache.org/archetype/archetype-models/archetype-descriptor/archetype-descriptor.html
-4. https://maven.apache.org/archetype/archetype-models/archetype-catalog/archetype-catalog.html
-5. https://rhuanrocha.net/2018/10/13/creating-a-custom-maven-archetype/
+1. https://maven.apache.org/archetypes/maven-archetype-archetype/
+1. https://maven.apache.org/guides/mini/guide-creating-archetypes.html
+1. http://maven.apache.org/archetype/archetype-models/archetype-descriptor/archetype-descriptor.html
+1. https://maven.apache.org/archetype/archetype-models/archetype-catalog/archetype-catalog.html
+1. https://rhuanrocha.net/2018/10/13/creating-a-custom-maven-archetype/
 
