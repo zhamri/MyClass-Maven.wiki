@@ -94,5 +94,6 @@ $ mvn compiler:compile -Dmaven.compiler.verbose=true
 ### References:
 
 1. https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
+1. https://maven.apache.org/plugins/index.html
 
 
