@@ -1,4 +1,3 @@
-## Maven Lifecycle and Plugins
 
 ### Run the command and see the output
 
