@@ -1,8 +1,18 @@
-# Example:
-
-### Quick Start
+## Generate Maven Project:
 ```
-$ mvn archetype:generate -DgroupId=com.zhamri.stiw3054 -DartifactId=HelloMavenApp -DarchetypeArtifactId=maven-archetype-quickstart -Dversion=1.0-SNAPSHOT
+$ mvn archetype:generate
+```
+
+### archetype:generate
+1. Archetype (Type of Development: eg. web, spring)
+2. Group ID (package/folder directory)
+3. Artifact ID (Project Name)
+4. Version
+5. Package (Jar file)
+
+### Generate Simple Project:
+```
+$ mvn archetype:generate -DgroupId=com.zhamri.stiw3054 -DartifactId=HelloMavenApp -DarchetypeArtifactId=maven-archetype-quickstart -Dversion=1.0-SNAPSHOT -DinteractiveMode=false
 ```
 
 ### Result: Generated Files
