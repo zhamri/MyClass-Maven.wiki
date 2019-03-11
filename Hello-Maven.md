@@ -32,3 +32,8 @@ groupId=com.zhamri.stiw3054
 artifactId=Hello-Maven
 version=1.0
 ```
+### References:
+1. https://maven.apache.org/guides/getting-started/
+1. https://maven.apache.org/guides/introduction/introduction-to-the-pom.html
+1. https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
+1. https://adityasridhar.com/posts/how-to-get-started-with-maven
