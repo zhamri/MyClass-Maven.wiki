@@ -43,6 +43,8 @@ Example: (go to the `target` directory)
 $ java -cp yourMavenProject-1.0.jar com.soc.stiw3054.HelloWorld
 ```
 
+### References:
+1. https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html
 
 
 
