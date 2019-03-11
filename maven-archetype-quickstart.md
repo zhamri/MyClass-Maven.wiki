@@ -104,3 +104,5 @@ public class AppTest
 
 ### References:
 1. https://www.tutorialspoint.com/maven/maven_project_templates.htm
+1. https://maven.apache.org/archetypes/maven-archetype-quickstart/
+1. https://maven.apache.org/archetypes/maven-archetype-simple/
