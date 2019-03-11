@@ -1,3 +1,13 @@
+## Maven Lifecycle/Phase:
+Example:
+```
+1. validate (check pom.xml and the file structure)
+2. compile
+3. test
+4. package (create a jar file)
+5. install (install to local maven repository)
+6. deploy (upload to the remote repository)
+```
 
 ### Run the command and see the output
 
