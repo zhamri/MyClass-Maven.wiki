@@ -53,3 +53,21 @@
 
 </project>
 ```
+
+## Test Ignore Configuration:
+```xml
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>${surefire.version}</version>
+                <configuration>
+                    <testFailureIgnore>true</testFailureIgnore>
+                </configuration>
+            </plugin>
+```
+
+## Skip Test:
+
+```
+$ mvn install -Dmaven.test.skip=true
+```
