@@ -61,10 +61,11 @@ Example:
 
 ### References:
 1. https://maven.apache.org/plugins/maven-javadoc-plugin/
-2. https://maven.apache.org/plugins/maven-javadoc-plugin/javadoc-mojo.html
-3. https://maven.apache.org/plugins/maven-javadoc-plugin/dependency-info.html
-4. https://www.baeldung.com/javadoc
-5. https://www.mkyong.com/maven/generate-javadoc-jar-for-maven-based-project/
+1. https://maven.apache.org/plugins/maven-javadoc-plugin/usage.html
+1. https://maven.apache.org/plugins/maven-javadoc-plugin/javadoc-mojo.html
+1. https://maven.apache.org/plugins/maven-javadoc-plugin/dependency-info.html
+1. https://www.baeldung.com/javadoc
+1. https://www.mkyong.com/maven/generate-javadoc-jar-for-maven-based-project/
 
 ### Youtube:
 
